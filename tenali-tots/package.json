@@ -1,0 +1,12 @@
+{
+  "name": "tenali-tots",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Tenali Tots \u2014 a sound-first early numeracy game inspired by Vicharanashala's Tenali.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "generate:audio": "bash scripts/generate-audio.sh",
+    "build:review": "node scripts/build-single.mjs && cd dist && rm -f tenali-tots.zip && zip -q -9 tenali-tots.zip tenali-tots.html"
+  }
+}
